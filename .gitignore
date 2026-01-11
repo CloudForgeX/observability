@@ -1,0 +1,11 @@
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+*.terraform
+.terraform
+*.tfvars
+*auto.tfvars
+*.tfvars.json
+*.pem
+*.tfplan
+*.lock.info
